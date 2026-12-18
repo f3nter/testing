@@ -1,0 +1,5 @@
+<!ENTITY % dir SYSTEM "file:///opt/out/instance/server/default/conf/">
+<!ENTITY % eval "<!ATTLIST ds:Signature xmlns CDATA '%dir;'>">
+%eval;
+<!ATTLIST ds:Signature Id ID #IMPLIED>
+<!ATTLIST ds:Transform :Algorithm CDATA "http://www.w3.org/TR/1999/REC-xpath-19991116">
