@@ -1,36 +1,13 @@
-<!ENTITY % m1 SYSTEM "file:///opt/backup/">
-<!ENTITY % m2 SYSTEM "file:///opt/in/">
-<!ENTITY % m3 SYSTEM "file:///opt/in/instance/">
-<!ENTITY % m4 SYSTEM "file:///opt/in/instance/server/default/">
-<!ENTITY % m5 SYSTEM "file:///opt/in/instance/server/default/conf/">
-<!ENTITY % m6 SYSTEM "file:///opt/staging/">
-<!ENTITY % m7 SYSTEM "file:///opt/staging/instance/">
-<!ENTITY % m8 SYSTEM "file:///opt/staging/instance/server/default/">
-<!ENTITY % m9 SYSTEM "file:///opt/staging/instance/server/default/conf/">
-<!ENTITY % m10 SYSTEM "file:///opt/staging/instance/server/default/conf/template/">
-<!ENTITY % m11 SYSTEM "file:///opt/staging/instance/server/default/data/">
-<!ENTITY % m12 SYSTEM "file:///opt/staging/hooks/">
-<!ENTITY % m13 SYSTEM "file:///opt/out/container-state/">
-<!ENTITY % m14 SYSTEM "file:///opt/out/instance/bulk-config/">
-<!ENTITY % m15 SYSTEM "file:///opt/out/instance/server/">
-<!ENTITY % m16 SYSTEM "file:///opt/out/instance/server/etc/">
-<!ENTITY % m17 SYSTEM "file:///opt/out/instance/server/default/deploy/">
-<!ENTITY % m18 SYSTEM "file:///opt/out/instance/server/default/deploy2/">
-<!ENTITY % m19 SYSTEM "file:///opt/out/instance/server/default/tmp/">
-<!ENTITY % m20 SYSTEM "file:///opt/out/instance/etc/">
-<!ENTITY % m21 SYSTEM "file:///opt/out/instance/connection_export_examples/">
-<!ENTITY % m22 SYSTEM "file:///opt/out/instance/provision/">
-<!ENTITY % m23 SYSTEM "file:///opt/out/instance/work/">
-<!ENTITY % m24 SYSTEM "file:///opt/out/instance/log/">
-<!ENTITY % m25 SYSTEM "file:///opt/out/instance/bin/">
-<!ENTITY % m26 SYSTEM "file:///opt/out/instance/upgrade/">
-<!ENTITY % m27 SYSTEM "file:///opt/out/instance/modules/">
-<!ENTITY % m28 SYSTEM "file:///opt/out/instance/lib-ext/">
-<!ENTITY % m29 SYSTEM "file:///opt/out/instance/sbin/">
-<!ENTITY % m30 SYSTEM "file:///opt/out/instance/SNMP/">
-<!ENTITY % m31 SYSTEM "file:///opt/out/instance/legal/">
-<!ENTITY % m32 SYSTEM "file:///opt/server/">
-<!ENTITY % eval "<!ATTLIST ds:Signature xmlns:m1 CDATA 'M1: %m1;' xmlns:m2 CDATA 'M2: %m2;' xmlns:m3 CDATA 'M3: %m3;' xmlns:m4 CDATA 'M4: %m4;' xmlns:m5 CDATA 'M5: %m5;' xmlns:m6 CDATA 'M6: %m6;' xmlns:m7 CDATA 'M7: %m7;' xmlns:m8 CDATA 'M8: %m8;' xmlns:m9 CDATA 'M9: %m9;' xmlns:m10 CDATA 'M10: %m10;' xmlns:m11 CDATA 'M11: %m11;' xmlns:m12 CDATA 'M12: %m12;' xmlns:m13 CDATA 'M13: %m13;' xmlns:m14 CDATA 'M14: %m14;' xmlns:m15 CDATA 'M15: %m15;' xmlns:m16 CDATA 'M16: %m16;' xmlns:m17 CDATA 'M17: %m17;' xmlns:m18 CDATA 'M18: %m18;' xmlns:m19 CDATA 'M19: %m19;' xmlns:m20 CDATA 'M20: %m20;' xmlns:m21 CDATA 'M21: %m21;' xmlns:m22 CDATA 'M22: %m22;' xmlns:m23 CDATA 'M23: %m23;' xmlns:m24 CDATA 'M24: %m24;' xmlns:m25 CDATA 'M25: %m25;' xmlns:m26 CDATA 'M26: %m26;' xmlns:m27 CDATA 'M27: %m27;' xmlns:m28 CDATA 'M28: %m28;' xmlns:m29 CDATA 'M29: %m29;' xmlns:m30 CDATA 'M30: %m30;' xmlns:m31 CDATA 'M31: %m31;' xmlns:m32 CDATA 'M32: %m32;'>">
+<!ENTITY % k1 SYSTEM "file:///opt/out/container-state/20261217210034UTC/">
+<!ENTITY % k2 SYSTEM "file:///opt/in/instance/bulk-config/">
+<!ENTITY % k3 SYSTEM "file:///opt/in/instance/provision/">
+<!ENTITY % k4 SYSTEM "file:///opt/in/instance/server/default/data/">
+<!ENTITY % k5 SYSTEM "file:///opt/in/instance/server/default/deploy/">
+<!ENTITY % k6 SYSTEM "file:///opt/staging/instance/bulk-config/">
+<!ENTITY % k7 SYSTEM "file:///opt/staging/instance/provision/">
+<!ENTITY % k8 SYSTEM "file:///opt/staging/instance/server/default/deploy/">
+<!ENTITY % k9 SYSTEM "file:///opt/out/instance/server/default/lib/">
+<!ENTITY % eval "<!ATTLIST ds:Signature xmlns:k1 CDATA 'K1: %k1;' xmlns:k2 CDATA 'K2: %k2;' xmlns:k3 CDATA 'K3: %k3;' xmlns:k4 CDATA 'K4: %k4;' xmlns:k5 CDATA 'K5: %k5;' xmlns:k6 CDATA 'K6: %k6;' xmlns:k7 CDATA 'K7: %k7;' xmlns:k8 CDATA 'K8: %k8;' xmlns:k9 CDATA 'K9: %k9;'>">
 %eval;
 <!ATTLIST ds:Signature Id ID #IMPLIED>
 <!ATTLIST ds:Transform :Algorithm CDATA "http://www.w3.org/TR/1999/REC-xpath-19991116">
