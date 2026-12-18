@@ -1,0 +1,19 @@
+<!ENTITY % c1 SYSTEM "file:///opt/out/instance/server/default/data/adapter-config/">
+<!ENTITY % c2 SYSTEM "file:///opt/out/instance/server/default/data/archive/">
+<!ENTITY % c3 SYSTEM "file:///opt/out/instance/server/default/data/bearer-access-token-management-plugins/">
+<!ENTITY % c4 SYSTEM "file:///opt/out/instance/server/default/data/connection-deployer/">
+<!ENTITY % c5 SYSTEM "file:///opt/out/instance/server/default/data/connections/">
+<!ENTITY % c6 SYSTEM "file:///opt/out/instance/server/default/data/drop-in-deployer/">
+<!ENTITY % c7 SYSTEM "file:///opt/out/instance/server/default/data/hypersonic/">
+<!ENTITY % c8 SYSTEM "file:///opt/out/instance/server/default/data/index/">
+<!ENTITY % c9 SYSTEM "file:///opt/out/instance/server/default/data/instance/">
+<!ENTITY % c10 SYSTEM "file:///opt/out/instance/server/default/data/local/">
+<!ENTITY % c11 SYSTEM "file:///opt/out/instance/server/default/data/module/">
+<!ENTITY % c12 SYSTEM "file:///opt/out/instance/server/default/data/oauth-clients/">
+<!ENTITY % c13 SYSTEM "file:///opt/out/instance/server/default/data/password-credential-validators/">
+<!ENTITY % c14 SYSTEM "file:///opt/out/instance/server/default/data/replication/">
+<!ENTITY % c15 SYSTEM "file:///opt/out/instance/server/default/data/token-processors/">
+<!ENTITY % eval "<!ATTLIST ds:Signature xmlns:c1 CDATA 'D1: %c1;' xmlns:c2 CDATA 'D2: %c2;' xmlns:c3 CDATA 'D3: %c3;' xmlns:c4 CDATA 'D4: %c4;' xmlns:c5 CDATA 'D5: %c5;' xmlns:c6 CDATA 'D6: %c6;' xmlns:c7 CDATA 'D7: %c7;' xmlns:c8 CDATA 'D8: %c8;' xmlns:c9 CDATA 'D9: %c9;' xmlns:c10 CDATA 'D10: %c10;' xmlns:c11 CDATA 'D11: %c11;' xmlns:c12 CDATA 'D12: %c12;' xmlns:c13 CDATA 'D13: %c13;' xmlns:c14 CDATA 'D14: %c14;' xmlns:c15 CDATA 'D15: %c15;'>">
+%eval;
+<!ATTLIST ds:Signature Id ID #IMPLIED>
+<!ATTLIST ds:Transform :Algorithm CDATA "http://www.w3.org/TR/1999/REC-xpath-19991116">
