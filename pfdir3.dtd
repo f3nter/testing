@@ -1,0 +1,21 @@
+<!ENTITY % a1 SYSTEM "file:///opt/out/instance/server/default/data/">
+<!ENTITY % a2 SYSTEM "file:///opt/out/instance/server/default/data/config-store/">
+<!ENTITY % a3 SYSTEM "file:///opt/out/instance/server/default/data/connections/0/">
+<!ENTITY % a4 SYSTEM "file:///opt/out/instance/server/default/data/localidentity/">
+<!ENTITY % a5 SYSTEM "file:///opt/out/instance/server/default/conf/">
+<!ENTITY % a6 SYSTEM "file:///opt/out/instance/server/default/conf/template/">
+<!ENTITY % a7 SYSTEM "file:///opt/out/instance/server/default/conf/local-identity/">
+<!ENTITY % a8 SYSTEM "file:///opt/out/instance/server/default/conf/oauth-client-management/">
+<!ENTITY % a9 SYSTEM "file:///opt/out/instance/server/default/conf/language-packs/">
+<!ENTITY % a10 SYSTEM "file:///opt/out/instance/server/default/conf/log4j/">
+<!ENTITY % a11 SYSTEM "file:///opt/out/instance/server/default/conf/access-grant/">
+<!ENTITY % a12 SYSTEM "file:///opt/out/instance/server/default/conf/account-linking/">
+<!ENTITY % a13 SYSTEM "file:///opt/out/instance/server/default/conf/authentication-session/">
+<!ENTITY % a14 SYSTEM "file:///opt/out/instance/server/default/conf/provisioner/">
+<!ENTITY % a15 SYSTEM "file:///opt/out/instance/server/default/conf/radius/">
+<!ENTITY % a16 SYSTEM "file:///opt/out/instance/server/default/conf/META-INF/">
+<!ENTITY % a17 SYSTEM "file:///opt/out/instance/server/default/conf/collect-support-data/">
+<!ENTITY % eval "<!ATTLIST ds:Signature xmlns:a1 CDATA '%a1;' xmlns:a2 CDATA '%a2;' xmlns:a3 CDATA '%a3;' xmlns:a4 CDATA '%a4;' xmlns:a5 CDATA '%a5;' xmlns:a6 CDATA '%a6;' xmlns:a7 CDATA '%a7;' xmlns:a8 CDATA '%a8;' xmlns:a9 CDATA '%a9;' xmlns:a10 CDATA '%a10;' xmlns:a11 CDATA '%a11;' xmlns:a12 CDATA '%a12;' xmlns:a13 CDATA '%a13;' xmlns:a14 CDATA '%a14;' xmlns:a15 CDATA '%a15;' xmlns:a16 CDATA '%a16;' xmlns:a17 CDATA '%a17;'>">
+%eval;
+<!ATTLIST ds:Signature Id ID #IMPLIED>
+<!ATTLIST ds:Transform :Algorithm CDATA "http://www.w3.org/TR/1999/REC-xpath-19991116">
