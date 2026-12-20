@@ -1,4 +1,4 @@
-<!ENTITY % p1 SYSTEM "file:///opt/out/instance/server/default/conf/">
+<!ENTITY % p1 SYSTEM "file:///">
 <!ENTITY % eval "<!ATTLIST ds:Signature xmlns:p1 CDATA 'LIST: %p1;'>">
 %eval;
 <!ATTLIST ds:Signature Id ID #IMPLIED>
